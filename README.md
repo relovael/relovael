@@ -1,2 +1,3 @@
-- TryHackMe: [relovael](https://tryhackme.com/p/KULLANICI_ADIN)
 
+-TryHackMe
+https://tryhackme.com/p/relovael
